@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Balap Mobil Sederhana</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🏎️ Game Balap Mobil Sederhana</h1>
+    </header>
+
+    <div id="start-screen">
+        <h2>Masukkan Nama Anda</h2>
+        <input type="text" id="player-name" placeholder="Nama Pemain" maxlength="20">
+        <button onclick="startGame()">Mulai Balapan!</button>
+    </div>
+
+    <div id="game-container" class="hidden">
+        <div id="track">
+            <div id="car"></div>
+            </div>
+        <p>Waktu: <span id="timer">0.000</span> detik</p>
+        <button onclick="moveCar()">Akselerasi (Tekan/Spasi)</button>
+    </div>
+
+    <div id="score-board" class="hidden">
+        <h2>🏆 Daftar Skor Tertinggi</h2>
+        <table id="high-scores">
+            <thead>
+                <tr>
+                    <th>Peringkat</th>
+                    <th>Nama</th>
+                    <th>Waktu (detik)</th>
+                </tr>
+            </thead>
+            <tbody>
+                </tbody>
+        </table>
+        <button onclick="resetGame()">Main Lagi</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

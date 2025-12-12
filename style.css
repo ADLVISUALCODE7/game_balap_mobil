@@ -1,0 +1,97 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #f4f4f9;
+    padding: 20px;
+}
+
+header h1 {
+    color: #333;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* Gaya Layar Mulai dan Skor */
+#start-screen, #score-board {
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+    margin-top: 20px;
+}
+
+#player-name {
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 200px;
+}
+
+/* Gaya Arena Balap */
+#game-container {
+    text-align: center;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+#track {
+    width: 400px;
+    height: 50px; /* Lebar trek balap */
+    background-color: #555; /* Warna jalanan */
+    margin: 20px auto;
+    position: relative;
+    border-top: 5px dashed white;
+    border-bottom: 5px dashed white;
+}
+
+#car {
+    width: 30px;
+    height: 30px;
+    background-color: red;
+    border-radius: 5px;
+    position: absolute;
+    left: 0;
+    top: 10px; /* Posisi mobil di tengah trek */
+    transition: left 0.1s linear; /* Animasi pergerakan */
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+/* Gaya Tabel Skor */
+#high-scores {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+#high-scores th, #high-scores td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+#high-scores th {
+    background-color: #4CAF50;
+    color: white;
+}
